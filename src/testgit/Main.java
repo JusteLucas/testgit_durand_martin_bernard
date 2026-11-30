@@ -14,7 +14,7 @@ public class Main {
      * @param args the command line arguments
      */
     public static void main(String[] args) {
-        System.out.println("A : Lecomte Lucas");
+        System.out.println("A : Alice");
         System.out.println("B : Privitera Nicolas");
         System.out.println("C : Assouline Alexander");
     }
